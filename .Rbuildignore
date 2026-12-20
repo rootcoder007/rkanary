@@ -18,3 +18,5 @@
 ^src/.*\.so$
 ^\.covrignore$
 ^LICENSE\.md$
+^contrib$
+^prebuilt$

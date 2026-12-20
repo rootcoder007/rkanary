@@ -1,0 +1,29 @@
+# SPDX-FileCopyrightText: 2026 Vansh Singh Ruhela (rootcoder007)
+# SPDX-License-Identifier: GPL-3.0-or-later
+# How to cite rkanary. The version follows DESCRIPTION.
+cff-version: 1.2.0
+message: "If you use rkanary in your work, please cite it as below."
+type: software
+title: "rkanary: Semantic Code Analysis and Taint Tracking for R"
+abstract: >-
+  rkanary is an R package for semantic code analysis: it parses R and the
+  languages around it with vendored tree-sitter grammars, tracks values from
+  untrusted sources to the calls that sink them, maps each finding to a CWE, and
+  writes plain text, SARIF 2.1.0, GitLab SAST or JSON. It has no runtime
+  dependency outside base R.
+authors:
+  - family-names: "Ruhela"
+    given-names: "Vansh Singh"
+    orcid: "https://orcid.org/0009-0004-1750-3592"
+    alias: rootcoder007
+version: 0.0.1
+license: GPL-3.0-or-later
+repository-code: "https://github.com/rootcoder007/rkanary"
+keywords:
+  - static analysis
+  - taint tracking
+  - R
+  - security
+  - SARIF
+  - CWE
+  - tree-sitter

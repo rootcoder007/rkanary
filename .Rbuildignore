@@ -20,3 +20,4 @@
 ^LICENSE\.md$
 ^contrib$
 ^prebuilt$
+^CITATION\.cff$

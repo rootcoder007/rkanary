@@ -36,7 +36,7 @@
 
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="0.0.1" id="rkanary-001">rkanary 0.0.1<a class="anchor" aria-label="anchor" href="#rkanary-001"></a></h2>
-<p>The first version; not yet released.</p>
+<p>The first version.</p>
 <ul><li><p>The package is named rkanary (it was <code>rcanary</code>, a name already used by a Rust analysis tool). Functions, the command and the action input names follow: <code>rcanary_scan()</code> is <code><a href="../reference/rkanary_scan.html">rkanary_scan()</a></code>.</p></li>
 <li><p>rkanary is free software under GPL-3.0-or-later.</p></li>
 <li><p>R taint is flow-sensitive: it follows each scope’s control-flow graph, so a variable overwritten with clean data before a sink is no longer reported, and neither is a value assigned only after it. Loop variables of <code>for</code> now carry the taint of the sequence.</p></li>

@@ -2,7 +2,7 @@
 
 ## rkanary 0.0.1
 
-The first version; not yet released.
+The first version.
 
 - The package is named rkanary (it was `rcanary`, a name already used by
   a Rust analysis tool). Functions, the command and the action input

@@ -111,8 +111,9 @@ will report some correct code and miss some defects.
 
 |  |  |
 |----|----|
-| **R** | 4.1 or later, on any system R runs on: rkanary is plain R, with nothing to compile. |
-| **Dependencies** | `stats` and `utils` only. `jsonlite` (suggested) is needed only for `sca`. |
+| **R** | 4.1 or later, on any system R runs on. |
+| **Compiling** | A C compiler and `make` (`Rtools` on Windows). The tree-sitter runtime and the thirteen vendored grammars under `src/ts` are built during the install, which is most of its minute. |
+| **Dependencies** | `stats` and `utils` only, both of which ship with R. `jsonlite` (suggested) is needed only for `sca`. |
 | **Network** | None, except `sca`, which queries the OSV database. |
 
 ## Install
@@ -124,6 +125,11 @@ rkanary is not on CRAN yet. From GitHub:
 install.packages("remotes")
 remotes::install_github("rootcoder007/rkanary")
 ```
+
+The install compiles the vendored grammars, so it needs a C toolchain
+and takes about a minute; afterwards
+[`rkanary::rkanary_scan()`](https://rootcoder007.github.io/rkanary/reference/rkanary_scan.md)
+works with no network access.
 
 From a checkout:
 

@@ -15,6 +15,7 @@
 [![self-scan](https://github.com/rootcoder007/rkanary/actions/workflows/self-scan.yaml/badge.svg?branch=main)](https://github.com/rootcoder007/rkanary/actions/workflows/self-scan.yaml)
 [![R 4.1+](https://img.shields.io/badge/R-4.1%2B-276DC3)](DESCRIPTION)
 [![Docs](https://img.shields.io/badge/docs-rootcoder007.github.io%2Frkanary-276DC3)](https://rootcoder007.github.io/rkanary/)
+[![r-universe](https://rootcoder007.r-universe.dev/badges/rkanary)](https://rootcoder007.r-universe.dev/rkanary)
 
 </div>
 

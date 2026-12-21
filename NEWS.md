@@ -1,6 +1,6 @@
 # rkanary 0.0.1
 
-The first version; not yet released.
+The first version.
 
 * The package is named rkanary (it was `rcanary`, a name already used by a Rust analysis tool). Functions, the command and the action input names follow: `rcanary_scan()` is `rkanary_scan()`.
 * rkanary is free software under GPL-3.0-or-later.

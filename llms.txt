@@ -10,6 +10,7 @@ analysis](https://raw.githubusercontent.com/rootcoder007/rkanary/main/.github/as
 [![R
 4.1+](https://img.shields.io/badge/R-4.1%2B-276DC3)](https://rootcoder007.github.io/rkanary/DESCRIPTION)
 [![Docs](https://img.shields.io/badge/docs-rootcoder007.github.io%2Frkanary-276DC3)](https://rootcoder007.github.io/rkanary/)
+[![r-universe](https://rootcoder007.r-universe.dev/badges/rkanary)](https://rootcoder007.r-universe.dev/rkanary)
 
 rkanary parses R into a positioned syntax tree, follows untrusted input
 to the calls that would misuse it, and reports what it finds as SARIF

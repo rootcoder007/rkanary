@@ -252,10 +252,11 @@
 <div class="section level2">
 <h2 id="install">Install<a class="anchor" aria-label="anchor" href="#install"></a>
 </h2>
-<p>rkanary is not on CRAN yet. From GitHub:</p>
+<p>rkanary is not on CRAN. Install from GitHub; <code>@main</code> is the branch, a tag is a release:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"remotes"</span><span class="op">)</span></span>
-<span><span class="fu">remotes</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"rootcoder007/rkanary"</span><span class="op">)</span></span></code></pre></div>
+<span><span class="fu">remotes</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"rootcoder007/rkanary"</span><span class="op">)</span>          <span class="co"># the branch</span></span>
+<span><span class="fu">remotes</span><span class="fu">::</span><span class="fu"><a href="https://remotes.r-lib.org/reference/install_github.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"rootcoder007/rkanary@v0.0.1"</span><span class="op">)</span>   <span class="co"># a tagged version</span></span></code></pre></div>
 <p>The install compiles the vendored grammars, so it needs a C toolchain and takes about a minute; afterwards <code><a href="reference/rkanary_scan.html">rkanary::rkanary_scan()</a></code> works with no network access.</p>
 <p>From a checkout:</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
@@ -313,7 +314,7 @@
 <span id="cb7-17"><a href="#cb7-17" tabindex="-1"></a><span class="at">      </span><span class="kw">-</span><span class="at"> </span><span class="fu">uses</span><span class="kw">:</span><span class="at"> github/codeql-action/upload-sarif@v3</span></span>
 <span id="cb7-18"><a href="#cb7-18" tabindex="-1"></a><span class="at">        </span><span class="fu">with</span><span class="kw">:</span></span>
 <span id="cb7-19"><a href="#cb7-19" tabindex="-1"></a><span class="at">          </span><span class="fu">sarif_file</span><span class="kw">:</span><span class="at"> rkanary.sarif</span></span></code></pre></div>
-<p>Until the first tagged release, <code>@main</code> follows the default branch; pin a commit SHA for a fixed version.</p>
+<p><code>@main</code> follows the default branch; pin a release tag or a commit SHA for a fixed version.</p>
 </div>
 <div class="section level2">
 <h2 id="gitlab">GitLab<a class="anchor" aria-label="anchor" href="#gitlab"></a>
@@ -366,7 +367,7 @@
 <div class="section level2">
 <h2 id="lifecycle">Lifecycle<a class="anchor" aria-label="anchor" href="#lifecycle"></a>
 </h2>
-<p>rkanary has not been released yet; the version is 0.0.1. The rule identifiers, the SARIF output and the <code><a href="reference/rkanary_scan.html">rkanary_scan()</a></code> interface are meant to stay stable, and new rules are additive. From the first release on, a breaking change gets a minor version bump and a <a href="NEWS.html">NEWS.md</a> entry.</p>
+<p>rkanary is at version 0.0.1. The rule identifiers, the SARIF output and the <code><a href="reference/rkanary_scan.html">rkanary_scan()</a></code> interface are meant to stay stable, and new rules are additive. A breaking change gets a minor version bump and a <a href="NEWS.html">NEWS.md</a> entry.</p>
 </div>
 <div class="section level2">
 <h2 id="compared-with">Compared with<a class="anchor" aria-label="anchor" href="#compared-with"></a>

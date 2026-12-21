@@ -77,11 +77,13 @@ Precision is the rule's own estimate: a `low` rule is a heuristic that will repo
 
 ## Install
 
-rkanary is not on CRAN yet. From GitHub:
+rkanary is not on CRAN. Install from GitHub; `@main` is the branch, a tag is a
+release:
 
 ```r
 install.packages("remotes")
-remotes::install_github("rootcoder007/rkanary")
+remotes::install_github("rootcoder007/rkanary")          # the branch
+remotes::install_github("rootcoder007/rkanary@v0.0.1")   # a tagged version
 ```
 
 The install compiles the vendored grammars, so it needs a C toolchain and takes about
@@ -160,7 +162,7 @@ jobs:
           sarif_file: rkanary.sarif
 ```
 
-Until the first tagged release, `@main` follows the default branch; pin a commit SHA for a fixed version.
+`@main` follows the default branch; pin a release tag or a commit SHA for a fixed version.
 
 ## GitLab
 
@@ -215,7 +217,7 @@ Measured results on 60 CRAN packages and on the R security advisories, including
 
 ## Lifecycle
 
-rkanary has not been released yet; the version is 0.0.1. The rule identifiers, the SARIF output and the `rkanary_scan()` interface are meant to stay stable, and new rules are additive. From the first release on, a breaking change gets a minor version bump and a [NEWS.md](NEWS.md) entry.
+rkanary is at version 0.0.1. The rule identifiers, the SARIF output and the `rkanary_scan()` interface are meant to stay stable, and new rules are additive. A breaking change gets a minor version bump and a [NEWS.md](NEWS.md) entry.
 
 ## Compared with
 

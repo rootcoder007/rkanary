@@ -119,8 +119,16 @@ will report some correct code and miss some defects.
 
 ## Install
 
-rkanary is not on CRAN. Install from GitHub; `@main` is the branch, a
-tag is a release:
+rkanary is not on CRAN. It is on r-universe, which builds it for each
+release and for every push to the branch:
+
+``` r
+
+install.packages("rkanary", repos = c("https://rootcoder007.r-universe.dev",
+                                      "https://cloud.r-project.org"))
+```
+
+From GitHub, where `@main` is the branch and a tag is a release:
 
 ``` r
 

@@ -20,3 +20,6 @@ cobertura.xmlsite/
 dev/HANDOFF.md
 dev/WORK-UNITS.md
 dev/cwe/PROGRESS.md
+
+# build output of the Awesome-OS recipe in contrib/awesome-os
+/prebuilt/

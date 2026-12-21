@@ -1,10 +1,6 @@
 # Awesome-OS capability recipe for rkanary (upstream-provided)
 
-I wrote this so `cap-rkanary` builds the scanner instead of describing it. The
-wrapper in that project lists rkanary as a component, but nothing in it compiles
-or runs the package, and its `prebuilt/manifest` carries one digest used for four
-platforms at once with no release behind it. Somebody downstream will pin that
-digest, so it should come from a build.
+This recipe comes from rootcoder007, the maintainer of RKANARY, so `cap-rkanary` can build the scanner.
 
 ## What to copy where
 
@@ -13,7 +9,7 @@ digest, so it should come from a build.
 | `scripts/build-native.mts` | `scripts/build-native.mts` |
 | `tests/capability.test.mts` | `tests/capability.test.mts` |
 | `NOTICE.txt` | `NOTICE`, appended to the existing one |
-| this `README.md` | keep it under `contrib/awesome-os/`, or fold it into your own |
+| this `README.md` | keep it under `packaging/community/awesome-os/`, or fold it into your own |
 
 ## Running it
 

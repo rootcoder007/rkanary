@@ -11,6 +11,11 @@
 #include <R_ext/Rdynload.h>
 #include "tree_sitter/api.h"
 
+/* The abort() replacement forced in by rkabort.h. */
+void rk_abort(void) {
+  Rf_error("internal parser failure");
+}
+
 const TSLanguage *tree_sitter_python(void);
 const TSLanguage *tree_sitter_c(void);
 const TSLanguage *tree_sitter_cpp(void);

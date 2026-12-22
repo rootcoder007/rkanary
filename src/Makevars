@@ -1,5 +1,5 @@
 # Tree-sitter runtime (lib.c includes the rest) and the vendored grammars.
-PKG_CPPFLAGS = -Its/lib/include -Its/lib/src -DNDEBUG -D_DEFAULT_SOURCE
+PKG_CPPFLAGS = -Its/lib/include -Its/lib/src -DNDEBUG -D_DEFAULT_SOURCE -include rkabort.h
 OBJECTS = rcts.o ts/lib/src/lib.o \
   ts/python/parser.o ts/python/scanner.o \
   ts/c/parser.o \
